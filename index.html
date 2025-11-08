@@ -3,29 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Explorer’s Base</title>
+    <title>Document</title>
+    <!-- <script src="hello.js"></script> -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>My Portfolio</h1>
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="projects.html">Projects</a>
-            
-        </nav>
-    </header>
+   <h1>ROCK PAPER SCISSOR</h1>
+   <DIV class="choices">
+    <DIV id="rock" class="choice">
+        <img src="rock.png">
+    </DIV>
+    <div id="paper" class="choice">
+        <img src="download (1).png">
+    </div>
+    <div id="scissor" class="choice">
+        <img src="scissor.png">
+    </div>
+   
+   </DIV>
 
-    <section class="home-section">
-        <div class="home-text">
-            <h2>Hello, I’m Bhvaish rai</h2>
-            <p>Welcome to my digital space where I showcase my journey and creations.</p>
-            <a href="projects.html" class="btn">Explore My Work</a>
+   <div class="fscore">
+        <div class="score">
+        <p id="yscore">0</p>
+        <p>you</p>
+        </div> 
+        <div class="score">
+        <p id="cscore">0</p>
+        <p>comp</p>
         </div>
-        <div class="home-image">
-            <img src="images/profile.jpg" alt="Profile Picture">
-        </div>
-    </section>
+    </div>
+        
+   <div class="final">
+    <p id="msg">play your move</p>
+   </div>
+
+    <script src="hello.js"></script>
 </body>
+
 </html>
